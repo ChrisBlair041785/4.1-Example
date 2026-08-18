@@ -1,25 +1,48 @@
-import logo from './logo.svg';
-import './App.css';
-
+function Profile1() { 
+  return(
+    <>
+      <img src="https://i.imgur.com/QIrZWGIs.jpg"
+      alt="Alan L. Hart" /><br/>
+      <text>Alan L. Hart</text>
+    </>
+  );
+}
+function Profile2() { 
+  return(
+    <>
+      <img src="https://i.imgur.com/jA8hHMpm.jpg"
+      alt="Katsuko Saruhashi" /><br/>
+      <text>Katsuko Saruhashi</text>
+    </>
+  );
+}
+function Profile3() { 
+  return(
+    <>
+      <img src="https://i.imgur.com/lICfvbD.jpg"
+      alt="Aklilu Lemma" /><br/>
+      <text>Aklilu Lemma</text>
+    </>
+  );
+}
+export default function Gallery() { 
+  return( 
+    <section> 
+      <h1>Amazing Scientists</h1>
+      <Profile1 /><br/>
+      <Profile2 /><br/>
+      <Profile3 /><br/>
+    </section>
+  );
+}
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+       <h1>       
+        <Gallery />
+       </h1>
       </header>
     </div>
   );
 }
-
-export default App;
